@@ -1,0 +1,74 @@
+main {
+    height: auto;
+    background-color: #D4A5B9;
+    text-align: center;
+    padding: 25px;
+}
+
+section img {
+    width: 100px;
+    margin-bottom: 15px;
+}
+
+main .section-cards-body {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;  
+}
+
+section {
+    box-shadow: 2px 2px 3px rgb(75, 14, 83);
+    width: 180px;
+    height: 100;
+    padding: 15px;
+    background-color: white;
+    color: rgb(136, 22, 85);
+    margin: 15px;
+    border-radius: 15px;
+    font-family: Livvic;
+    font-size: 17px;
+}
+
+
+
+section h3:hover {
+    text-decoration: underline;
+    color: rgb(77, 25, 145);
+    cursor: pointer;
+}
+
+section h3 {  /* TITULO DE LOS PRODUCTOS */
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-decoration: none;
+    color: rgb(219, 37, 122);
+}
+
+.section-cards-header h1 {   /* TITULO DE LA PAGINA */
+    color: rgb(53, 4, 37);
+    margin-bottom: 40px ;
+   
+}
+
+section p { 
+    margin-bottom: 10px;
+}
+
+section {
+    box-shadow: 2px 2px 3px rgb(75, 14, 83);
+    width: 180px;
+    padding: 15px;
+    background-color: white;
+    color: rgb(136, 22, 85);
+    margin: 15px;
+    border-radius: 15px;
+    font-family: Livvic;
+    font-size: 17px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+section:hover {
+    transform: translateY(-8px); 
+    box-shadow: 5px 8px 15px rgba(0, 0, 0, 0.3); 
+}
+

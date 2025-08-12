@@ -1,0 +1,37 @@
+body {
+    background-color: #D4A5B9;
+}
+
+h1 {
+    background-color: #5e1c79;
+    text-align: center;
+    margin-top: 10px;
+}
+
+fieldset {
+    background: #e775ae;
+    font-size: 20px;
+    color: #5e1c79;
+    font-family: Livvic;
+    
+    align-items: center;
+}
+
+#comentarios {
+    width: 450px;
+    height: 60px;
+    display: block;
+}
+
+
+/* boton enviar */
+input[type="submit"] {   
+    background-color: #6e1633;
+    color: white;
+    border-radius: 5px;
+    font-size: 15px;
+    box-shadow: 2px 3px 2px #c89;
+    font-family: Livvic;
+    text-transform: uppercase;
+    margin-right: 10px;   
+}

@@ -1,0 +1,99 @@
+body {
+    background-color: #D4A5B9;
+}
+
+main {
+    height: auto;
+    padding: 20px;
+}
+
+main h1 {
+    text-align: center;
+}
+
+/* -------maquetado del formulario----------------- */
+
+.alta-form {
+    background-color: rgb(56, 10, 41);
+    width: 80%;
+    margin: 20px auto;
+    padding: 30px;
+    color: white;
+    border-radius: 20px;
+    border: 1px dashed rgb(48, 10, 53);
+}
+
+.input-group {
+    padding: 3px;
+    text-align: center;
+}
+
+main label {
+    color: #badc58;
+    text-transform: capitalize;
+    display: block;  
+   margin-bottom: 5px;
+  
+}
+
+main label [for="envio"] {
+    display: inline-block; 
+    margin: 10px 0
+}
+
+main button {
+ 
+  display: block;  
+  margin: auto;
+
+  height: 40px;
+  width: 40%;
+  background-color: #6ab04c;
+  color: #130f40;
+  font-size: 20px;
+  border-radius: 5px;
+}
+
+main input {
+    width: 70%;
+    height: 30px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: #95afc0;
+}
+
+main input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
+
+
+/* -------maquetado d la tabla----------------- */
+th,td {
+    border: 1px solid black;
+    width: 100px;
+    height: 40px;
+    padding: 10px ;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 5px auto;
+ 
+}
+
+th {
+    text-transform: uppercase;
+    background-color: #111;
+    color: white; 
+    font-size: 20px;
+}
+
+td {
+    font-size: 18px ;
+}
+
+main h2 {
+    text-align: center;
+}
+
